@@ -1,6 +1,6 @@
 module ieb.im/gotvrelay
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.0
@@ -11,5 +11,5 @@ require (
 require (
 	golang.org/x/net v0.0.0-20211112202133-69e39bad7dc2 // indirect
 	golang.org/x/sys v0.0.0-20210616045830-e2b7044e8c71 // indirect
-	golang.org/x/text v0.3.6 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
